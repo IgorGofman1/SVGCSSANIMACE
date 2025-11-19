@@ -16,7 +16,7 @@ body{
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('img/valentin-petrov-m-mal-01.jpg');
+  background-image: url('img/jungle_forest_fog_147707_1920x1080.jpg');
   background-size: cover;
   background-position: center;
   animation: bgZoomIn 4s ease-in-out 1 forwards;
@@ -27,7 +27,7 @@ body{
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('img/after.png');
+  background-image: url('img/vecteezy_forest-leaf-border-illustration-for-fall-card-or-banner_25094438.png');
   background-size: cover;
   background-position: top;
   transform: scale(2);
